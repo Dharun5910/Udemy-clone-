@@ -8,7 +8,8 @@ This project is created to practice and improve my frontend web development skil
 - HTML5
 - CSS3
 - CSS Flexbox
+- Media Queries
 
-Link https://dharun5910.github.io/Udemy-clone-task-1/
+Link https://dharun5910.github.io/Udemy-clone-/
 
 **Purpose:** Frontend development practice and improving HTML & CSS skills.
